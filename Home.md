@@ -51,7 +51,7 @@
 ## 3. Livello di intervento personale e consapevolezza
 Prima di scrivere qualsiasi riga di codice o di ricorrere all'assistenza dell'AI, il lavoro è stato impostato tramite una fase di pianificazione autonoma:
 - **Mappa concettuale e appunti scritti:** È stata redatta una mappa strutturata su carta e appunti dettagliati per definire chiaramente i requisiti del gioco, il flusso delle schermate JavaFX, le interazioni utente (es. la gestione dei popup al posto del terminale) e le responsabilità delle classi.
-- Questo approccio ha permesso di avere una visione d'insieme pulita dell'architettura e di guidare l'assistente AI con richieste mirate e coerenti con gli obiettivi del progetto.
+Questo approccio ha permesso di avere una visione d'insieme pulita dell'architettura e di guidare l'assistente AI con richieste mirate e coerenti con gli obiettivi del progetto.
 Nonostante il supporto tecnico di Gemini nella scrittura del codice e l'ausilio di ChatGPT per la parte grafica, il livello di intervento personale è stato totale e fondamentale per:
 - **Revisione e Comprensione:** Ogni riga di codice suggerita è stata analizzata, compresa nei suoi meccanismi interni e adattata manualmente alle esigenze del progetto.
 - **Testing e Validazione:** L'esecuzione dei comandi di build e run (`./gradlew build` e `./gradlew run`) è stata verificata personalmente per assicurare la stabilità dell'applicazione.
